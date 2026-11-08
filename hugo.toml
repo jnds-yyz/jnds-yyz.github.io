@@ -1,0 +1,104 @@
+baseURL = "https://USERNAME.github.io/"
+languageCode = "zh-cn"
+defaultContentLanguage = "zh"
+title = "我的 Linux 学习笔记"
+theme = "PaperMod"
+
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+enableEmoji = true
+hasCJKLanguage = true
+
+[pagination]
+  pagerSize = 5
+
+# 搜索功能的前提：home 必须输出 JSON 索引
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+  section = ["HTML", "RSS"]
+  term = ["HTML", "RSS"]
+
+[params]
+  env = "production"
+  description = "《Linux 基础及应用》课程作业站点，记录命令、脚本与系统管理实验"
+  author = "袁润泽"
+  defaultTheme = "auto"
+  disableThemeToggle = false
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowWordCount = true
+  ShowRssButtonInSectionTermList = true
+  UseHugoToc = true
+  hideSummary = false
+  showtoc = true
+  tocopen = false
+
+  [params.homeInfoParams]
+    Title = "你好，我是袁润泽 👋"
+    Content = "这里是《Linux 基础及应用》的课程作业站点。平时实验里的命令、脚本和踩过的坑都记在这儿：文件与权限、Shell 编程、进程与 systemd，还有一个用 Hugo 从零搭起来的博客本身。"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/USERNAME"
+
+  [[params.socialIcons]]
+    name = "mail"
+    url = "mailto:USERNAME@example.com"
+
+  [params.assets]
+    disableHLJS = true
+    disableFingerprinting = false
+
+# 六大菜单：首页 / 关于 / 标签 / 分类 / 归档 / 搜索
+[menu]
+  [[menu.main]]
+    identifier = "home"
+    name = "首页"
+    url = "/"
+    weight = 10
+
+  [[menu.main]]
+    identifier = "about"
+    name = "关于"
+    url = "/about/"
+    weight = 20
+
+  [[menu.main]]
+    identifier = "tags"
+    name = "标签"
+    url = "/tags/"
+    weight = 30
+
+  [[menu.main]]
+    identifier = "categories"
+    name = "分类"
+    url = "/categories/"
+    weight = 40
+
+  [[menu.main]]
+    identifier = "archives"
+    name = "归档"
+    url = "/archives/"
+    weight = 50
+
+  [[menu.main]]
+    identifier = "search"
+    name = "搜索"
+    url = "/search/"
+    weight = 60
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    noClasses = false
+    lineNos = false
+  [markup.tableOfContents]
+    startLevel = 1
+    endLevel = 3
