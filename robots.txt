@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://jnds-yyz.github.io/sitemap.xml
